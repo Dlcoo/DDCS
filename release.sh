@@ -1,6 +1,6 @@
 set -ex
 
-targe_repo="asxez/DockerDesktop-CN"
+targe_repo="Dlcoo/DockerDesktop-CN"
 
 rm -rf tmp && mkdir -p dist tmp
 
